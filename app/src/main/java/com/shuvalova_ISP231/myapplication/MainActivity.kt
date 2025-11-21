@@ -20,6 +20,9 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
 
 
 class MainActivity : ComponentActivity() {
@@ -68,8 +71,8 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     {
         Text(
             text = message,
-            fontSize = 20.dp,
-            lineHeight = 40.dp,
+            fontSize = 20.sp,
+            lineHeight = 40.sp,
             textAlign = TextAlign.Center
         )
 
@@ -77,7 +80,8 @@ fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
             text = from, fontSize = 24.sp,
             modifier = Modifier
                 .padding(16.dp)
-                .align(alignment = Alignment.End)
+                .align(alignment = Alignment.End),
+
         )
     }
 
